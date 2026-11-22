@@ -3,7 +3,7 @@
   "slug": "poteca",
   "name": "Poteca",
   "version": "2.4.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Poteca: vizualizator și editor de trasee GPX, GeoJSON, KML și CSV, offline, implicit fără hartă de bază și fără rețea (hartă OpenStreetMap online opțională, oprită implicit). Statistici, profil de altitudine, editare, comparație și export.",
   "egress": [
     {
@@ -24,8 +24,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 938309,
-  "sha256": "41315b1decd2b1c6e52bb3dca1387447d98d845f85a41cf6581797da26b8b3f4",
+  "sizeBytes": 938369,
+  "sha256": "c53e731a8f6d3ac5cd377ed7548dba41c0998634f75a2a5a0c88371d8d7d6c20",
   "csp": {
     "present": true,
     "directives": {
@@ -41,7 +41,8 @@
       "frame-src": "'none'",
       "object-src": "'none'",
       "worker-src": "'self' blob:",
-      "manifest-src": "'self'"
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
