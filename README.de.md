@@ -64,7 +64,7 @@ Die Oberfläche hat 8 Sprachen: Rumänisch (Standard) und Englisch, vom Autor ve
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE` im Wurzelverzeichnis des Repositorys.
+Apache-2.0 — siehe die Datei `LICENSE` im Wurzelverzeichnis des Repositorys.
 
 ## OpenStreetMap-Basiskarte (optional)
 

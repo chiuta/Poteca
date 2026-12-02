@@ -64,7 +64,7 @@ L'interface existe en 8 langues : le roumain (par défaut) et l'anglais, rédig�
 
 ## Licence
 
-MIT — voir le fichier `LICENSE` à la racine du dépôt.
+Apache-2.0 — voir le fichier `LICENSE` à la racine du dépôt.
 
 ## Fond de carte OpenStreetMap (facultatif)
 

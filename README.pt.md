@@ -64,7 +64,7 @@ A interface tem 8 idiomas: romeno (predefinido) e inglês, escritos pelo autor; 
 
 ## Licença
 
-MIT — ver o ficheiro `LICENSE` na raiz do repositório.
+Apache-2.0 — ver o ficheiro `LICENSE` na raiz do repositório.
 
 ## Mapa base OpenStreetMap (opcional)
 

@@ -64,7 +64,7 @@ A felületnek 8 nyelve van: a román (alapértelmezett) és az angol a szerző m
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt a tároló gyökérkönyvtárában.
+Apache-2.0 — lásd a `LICENSE` fájlt a tároló gyökérkönyvtárában.
 
 ## OpenStreetMap alaptérkép (választható)
 

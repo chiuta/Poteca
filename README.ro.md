@@ -65,7 +65,7 @@ Interfața are 8 limbi: română (implicită) și engleză, scrise de autor; fra
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE` din rădăcina depozitului.
+Apache-2.0 — vezi fișierul `LICENSE` din rădăcina depozitului.
 
 ## Hartă de bază OpenStreetMap (opțională)
 

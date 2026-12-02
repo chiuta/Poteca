@@ -64,7 +64,7 @@ The interface has 8 languages: Romanian (default) and English, written by the au
 
 ## License
 
-MIT — see the `LICENSE` file in the repository root.
+Apache-2.0 — see the `LICENSE` file in the repository root.
 
 ## Optional OpenStreetMap base map
 
