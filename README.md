@@ -19,7 +19,7 @@ The screenshot shows synthetic demo data ("Load example"), generated locally; th
 ## How to use
 
 1. **Open files** (or drag them onto the page): several files at once. The import log tells you what was read, what was ignored and why.
-2. **Tracks** tab: visibility, colour, name, deletion. **Statistics**: the values, the difference between smoothed and raw ascent, the lap table (km or miles) and the segment table. The parameters (smoothing, ascent threshold, stop threshold) can be changed.
+2. **Tracks** tab: visibility, colour, name, deletion. **Statistics**: the values, the difference between smoothed and raw ascent, the lap table (km or miles) and the segment table. The parameters (smoothing, ascent threshold, stop threshold) can be changed. The **Copy summary** button copies all statistics as plain text.
 3. **Map**: mouse wheel / pinch / `+` `−` to zoom, drag or arrow keys to pan, `0` to fit. Modes: browse, add point, move point, delete point, waypoint.
 4. **Profile**: click or arrow keys (Shift = large step) move the cursor, in sync with the map; colour by gradient, speed or heart rate; mark A and B for trimming/extracting/splitting.
 5. **Edit** tab: trim to a range, split, merge, reverse, Douglas–Peucker simplification (with the resulting number of points shown beforehand), GPS jump removal, time offset, comparison of two tracks.

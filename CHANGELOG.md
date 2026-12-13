@@ -2,6 +2,12 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## Unreleased
+
+- Nou: butonul «Copiază rezumatul» din fila Statistici copiază în clipboard numele traseului și toate valorile afișate (text simplu, «etichetă: valoare»); mesaj de confirmare/eroare, tradus în cele 8 limbi.
+- Cod: rândurile statisticilor au fost extrase în `statRows` (folosite și de grilă); `Poteca.statRows` / `Poteca.statsText` sunt expuse pentru teste.
+- Teste: `tests/stats.test.mjs`.
+
 ## 2.4.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
