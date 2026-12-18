@@ -24,8 +24,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 962030,
-  "sha256": "23f3ff22fd136426b5d48ecabeef32ef3aeea90cfff7e7c5ea0bee3f9d21f644",
+  "sizeBytes": 993146,
+  "sha256": "0dc440b2b8e83316a97134a6f3d7a7f61190915d9fb93490e96f8136405ae9c0",
   "csp": {
     "present": true,
     "directives": {
@@ -72,6 +72,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -81,7 +82,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "exit",
@@ -90,6 +91,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -98,5 +100,16 @@
       "bridge"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 97,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
