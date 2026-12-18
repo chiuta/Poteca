@@ -1,8 +1,8 @@
 {
  "quality": {
   "scores": {
-   "perf": 65,
-   "a11y": 97,
+   "perf": 42,
+   "a11y": 100,
    "bp": 100,
    "seo": 92
   },

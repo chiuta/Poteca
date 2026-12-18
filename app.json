@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "poteca",
+  "slug": "Poteca",
   "name": "Poteca",
   "version": "2.4.5",
   "updated": "2026-12-13",
@@ -24,8 +24,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 993146,
-  "sha256": "0dc440b2b8e83316a97134a6f3d7a7f61190915d9fb93490e96f8136405ae9c0",
+  "sizeBytes": 994764,
+  "sha256": "ed6fe0a31ce19c933552537dd2ea35eedb6ca3f9a35f9d99737fa1fb273a012d",
   "csp": {
     "present": true,
     "directives": {
@@ -103,8 +103,8 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 25,
-      "a11y": 97,
+      "perf": 42,
+      "a11y": 100,
       "bp": 100,
       "seo": 92
     },
