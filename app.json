@@ -24,13 +24,13 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 994778,
-  "sha256": "75cba26158d55cb5824bcd905af701771492fb6eed544b271b4e6d7a3caa52d2",
+  "sizeBytes": 997216,
+  "sha256": "f0732131d21dc1d39ab61fd091b543320a2253506bd01304f2f0b4b2bf5a922c",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×10",
+      "script-src": "sha256×11",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob: https://tile.openstreetmap.org",
       "media-src": "data: blob:",
