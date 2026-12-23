@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "Poteca",
+  "slug": "poteca",
   "name": "Poteca",
   "version": "2.4.5",
   "updated": "2026-12-13",
@@ -24,13 +24,13 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 997216,
-  "sha256": "f0732131d21dc1d39ab61fd091b543320a2253506bd01304f2f0b4b2bf5a922c",
+  "sizeBytes": 998024,
+  "sha256": "ba6ac5544429ce355b25e298eb8915fe31978cd90a8e7fff53522be3ac8eca98",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×11",
+      "script-src": "sha256×12",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob: https://tile.openstreetmap.org",
       "media-src": "data: blob:",
