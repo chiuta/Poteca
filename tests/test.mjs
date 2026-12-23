@@ -979,7 +979,15 @@ test('G3 CSP strict, meta/versiune, fără rețea la pornire, fără erori', asy
   ok(!/\beval\(|new Function\(/.test(html.match(/<script>([\s\S]*)<\/script>/)[1]), 'fără eval');
   ok(new RegExp('<meta name="application-version" content="' + AVR + '">').test(html) && /<meta name="last-updated" content="\d{4}-\d{2}-\d{2}">/.test(html) && /<meta name="description" content="[^"]{20,}">/.test(html), 'meta versiune');
   ok(new RegExp('id="app-version">v ' + AVR + ' · \\d{4}-\\d{2}-\\d{2}<').test(html), '#app-version');
-  ok(!/https?:\/\/(?!www\.topografix|www\.garmin|www\.w3\.org|www\.opengis|www\.google\.com\/kml|buymeacoffee\.com|[a-z0-9-]+\.chiuta\.ro|tile\.openstreetmap\.org)/.test(html.replace(/<meta[^>]*>/g, '')), 'fără URL-uri externe în cod în afară de spații de nume XML');
+  // Blocul fff-kit are butoane de distribuire (linkuri pe care le deschide doar un clic al utilizatorului): se scot din verificarea codului propriu,
+  // dar gazdele lor sunt limitate la lista de mai jos; restul paginii nu are voie URL-uri externe.
+  const kit = (html.match(/<script id="fff-kit">[\s\S]*?<\/script>/) || [''])[0];
+  ok(kit.length > 0, 'blocul fff-kit există');
+  const kitHosts = [...new Set((kit.match(/https?:\/\/[a-z0-9.-]+\.[a-z]+/gi) || []).map(u => u.replace(/^https?:\/\//, '')))];
+  const share = ['wa.me', 't.me', 'www.facebook.com', 'x.com', 'www.linkedin.com', 'chiuta.ro', 'buymeacoffee.com', 'github.com', 'www.w3.org'];
+  ok(kitHosts.every(h => share.includes(h) || /\.chiuta\.ro$/.test(h)), 'gazde neașteptate în fff-kit: ' + kitHosts.join(', '));
+  const own = html.replace(kit, '').replace(/<meta[^>]*>/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
+  ok(!/https?:\/\/(?!www\.topografix|www\.garmin|www\.w3\.org|www\.opengis|www\.google\.com\/kml|buymeacoffee\.com|[a-z0-9-]+\.chiuta\.ro|tile\.openstreetmap\.org)/.test(own), 'fără URL-uri externe în cod în afară de spații de nume XML');
   const page = await newPage();
   eq((await cspViolations(page)).length, 0, 'zero violări CSP la pornire');
   await page.click('#btn-demo'); await page.waitForTimeout(300);
