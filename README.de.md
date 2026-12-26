@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.4.6 · **Zuletzt aktualisiert:** 2026-12-23
+**Version:** 2.5.0 · **Zuletzt aktualisiert:** 2026-12-26
 
 **Status:** stabil · **Offline:** vollständig; Internet nur für die optionale OpenStreetMap-Karte nötig (standardmäßig aus)
 

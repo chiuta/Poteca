@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.4.6 · **Ultima actualizare:** 2026-12-23
+**Versiune:** 2.5.0 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** stabil · **Offline:** complet; cere internet doar pentru harta OpenStreetMap opțională (oprită implicit)
 
