@@ -7820,7 +7820,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 });
 ;(function(){var T=window.FFF&&window.FFF.texturi;if(T&&T.configure)T.configure({"m":"moss","a":0.8,"seed":7});})();
 </script>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-HUTv+png2mMVSZDJXWUGJyTz4a8kclWoX/abAWT9YVo=' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-5D4wNA0gquvq7Sf61eBW89gB3HsUgFRodwfD+xqdJ1A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-gNINOYkxOY2cZ18e0ZocbGlNFxKqubRy+FO661+BVjQ=' 'sha256-q3JiA7YIUkjTxhyAYHaQ1lbZu5Aw2MoVZxNwi/bZsUc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-3GsTRB5aT7Jb9LckCk8VLGfJPwUkt941l0PuwqmiQFk=' 'sha256-t2Y7GT2Nvsg3lVCVzyo6k9/jO4On5ELgDwgXPBs3cFg=' 'sha256-QVrqe6hbXAS4l3fb64OcJ5cIvh/Ft+4CGEWvdlp0fIw='; style-src 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org; media-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-HUTv+png2mMVSZDJXWUGJyTz4a8kclWoX/abAWT9YVo=' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-5D4wNA0gquvq7Sf61eBW89gB3HsUgFRodwfD+xqdJ1A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-gNINOYkxOY2cZ18e0ZocbGlNFxKqubRy+FO661+BVjQ=' 'sha256-q3JiA7YIUkjTxhyAYHaQ1lbZu5Aw2MoVZxNwi/bZsUc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-oQ3MqPTM6sczbqn6oP8wvy/pgEEhrcbLVQMhPl1dka0=' 'sha256-t2Y7GT2Nvsg3lVCVzyo6k9/jO4On5ELgDwgXPBs3cFg=' 'sha256-QVrqe6hbXAS4l3fb64OcJ5cIvh/Ft+4CGEWvdlp0fIw='; style-src 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org; media-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="application-version" content="2.5.1">
@@ -9285,7 +9285,7 @@ function buildKML(tracks, wpts) {
     if (allT) {
       o.push('<gx:Track>');
       for (let i = 0; i < n; i++) o.push('<when>' + iso(tr.t[i]) + '</when>');
-      for (let i = 0; i < n; i++) o.push('<gx:coord>' + r7(tr.lon[i]) + ' ' + r7(tr.lat[i]) + (isNum(tr.ele[i]) ? ' ' + r2(tr.ele[i]) : ' 0') + '</gx:coord>');
+      for (let i = 0; i < n; i++) o.push('<gx:coord>' + r7(tr.lon[i]) + ' ' + r7(tr.lat[i]) + (isNum(tr.ele[i]) ? ' ' + r2(tr.ele[i]) : '') + '</gx:coord>');
       o.push('</gx:Track>');
     } else {
       o.push('<LineString><tessellate>1</tessellate><coordinates>');
